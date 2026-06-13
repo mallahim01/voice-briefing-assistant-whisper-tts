@@ -1,0 +1,5 @@
+Maya: Thanks for joining. The customer support team needs a faster way to review long call recordings.
+Jordan: The main pain point is that managers spend hours listening to calls before they can identify coaching opportunities.
+Maya: We should build a first version that transcribes uploaded audio, summarizes the call, extracts follow-up actions, and creates a short voice briefing.
+Priya: For the demo, local file storage is fine. We can add cloud storage and a dashboard later.
+Jordan: Decision made. Maya will prepare sample audio, Priya will validate transcript quality, and I will review the API by Friday.

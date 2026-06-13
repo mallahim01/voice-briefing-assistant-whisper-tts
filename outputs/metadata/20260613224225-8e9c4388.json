@@ -1,0 +1,9 @@
+{
+  "id": "20260613224225-8e9c4388",
+  "created_at": "2026-06-13T22:42:33.318052+00:00",
+  "type": "briefing",
+  "tts_model": "gpt-4o-mini-tts",
+  "voice": "coral",
+  "instructions": null,
+  "audio_path": "outputs\\briefings\\20260613224225-8e9c4388.mp3"
+}

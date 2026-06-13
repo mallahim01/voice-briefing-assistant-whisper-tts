@@ -1,0 +1,8 @@
+{
+  "id": "20260613224207-cd0786e2",
+  "created_at": "2026-06-13T22:42:07.299255+00:00",
+  "type": "transcription",
+  "source_filename": "sample_audio.wav",
+  "transcription_model": "whisper-1",
+  "transcript_path": "outputs\\transcripts\\20260613224207-cd0786e2.txt"
+}

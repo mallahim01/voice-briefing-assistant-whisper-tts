@@ -1,0 +1,18 @@
+{
+  "short_summary": "The team agreed to build a simple voice intelligence demo that transcribes call recordings, summarizes them, extracts follow-up actions, and generates a short spoken briefing.",
+  "key_points": [
+    "Support managers spend too much time reviewing long call recordings.",
+    "The first version should focus on upload, transcription, summarization, action extraction, and voice briefing generation.",
+    "Local file storage is acceptable for the portfolio demo."
+  ],
+  "action_items": [
+    "Maya will prepare sample audio.",
+    "Priya will validate transcript quality.",
+    "Jordan will review the API by Friday."
+  ],
+  "decisions": [
+    "Build a simple first version using local file storage.",
+    "Defer cloud storage and dashboard work to future production improvements."
+  ],
+  "follow_up_email_draft": "Subject: Voice Intelligence Demo Next Steps\n\nHi team,\n\nThanks for the discussion today. We agreed to build a first version of the voice intelligence workflow that supports audio upload, transcription, structured summarization, action item extraction, and voice briefing generation.\n\nNext steps:\n- Maya will prepare sample audio.\n- Priya will validate transcript quality.\n- Jordan will review the API by Friday.\n\nWe will keep the demo simple with local file storage and revisit cloud storage and dashboard options later.\n\nBest,\nMaya"
+}
